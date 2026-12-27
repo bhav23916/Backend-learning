@@ -1,0 +1,20 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "practice of backend",
+  "homepage": "https://github.com/bhav23916/Backend-learning#readme",
+  "bugs": {
+    "url": "https://github.com/bhav23916/Backend-learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhav23916/Backend-learning.git"
+  },
+  "license": "ISC",
+  "author": "bhavya sharma",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+   "bhavya":"node index.js"
+  }
+}
